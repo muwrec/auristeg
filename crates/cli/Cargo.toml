@@ -1,0 +1,10 @@
+[package]
+name = "auristeg-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+auristeg-core = { path = "../core" }
+clap = { version = "4", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "bmp"] }
+anyhow = "1"

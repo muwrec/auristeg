@@ -1,0 +1,11 @@
+[package]
+name = "auristeg-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+auristeg-core = { path = "../core" }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "bmp"] }
+eframe = "0.27"
+egui = "0.27"
+rfd = "0.14"
