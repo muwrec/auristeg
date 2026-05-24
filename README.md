@@ -2,17 +2,9 @@
 [![MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-2021-orange.svg)](https://www.rust-lang.org)
 
-```                                                                                   
-    _   _   _   _____   _____   _____   _____   _____              
-   / \ | | | | |_   _| | ____| | ____| |_   _| | ____|             
-  / _ \| | | |   | |   |  _|   |  _|     | |   |  _|               
- / ___ \ |_| |   | |   | |___  | |___    | |   | |___              
-/_/   \_\___/    |_|   |_____| |_____|   |_|   |_____|                                                   
-```
-
 # AuriSteg
 
-**AuriSteg** — image steganography tool written in **Rust (edition 2021)**.  
+Image steganography tool written in **Rust (edition 2021)**.  
 Adaptive embedding into noisy pixel regions with AES-256-GCM encryption.
 
 ## Architecture
